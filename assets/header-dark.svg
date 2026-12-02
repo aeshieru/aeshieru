@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" role="img" aria-label="John Richie Campo. Security engineer who ships products.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+.dot{animation:p 2s ease-out infinite}@keyframes p{0%{r:4;opacity:.6}70%,100%{r:11;opacity:0}}
+.bar{animation:g 1.2s cubic-bezier(.16,1,.3,1) both}@keyframes g{from{width:0}to{width:64px}}</style>
+<rect x=".5" y=".5" width="859" height="289" rx="14" fill="#0d1117" stroke="#272d38"/>
+<rect class="bar" x="48" y="44" width="64" height="4" rx="2" fill="#6f8bff"/>
+<text x="48" y="96" font-size="42" font-weight="700" fill="#f0f3f8" letter-spacing="-1.6">John Richie Campo</text>
+<text x="48" y="130" font-size="20" font-weight="500" fill="#f0f3f8">Security engineer who ships products.</text>
+<text x="48" y="158" font-size="14" fill="#9aa4b5">Offensive Security Engineer at iSkolar  ·  Co-Founder and Tech Lead at Fundr. Studio</text>
+<g transform="translate(640,52)"><rect width="172" height="30" rx="15" fill="#161b22"/><circle class="dot" cx="18" cy="15" r="4" fill="#6f8bff"/><circle cx="18" cy="15" r="4" fill="#6f8bff"/><text x="32" y="20" font-size="13" font-weight="600" fill="#f0f3f8">johnrichiecampo.dev</text></g>
+<line x1="48" y1="180" x2="812" y2="180" stroke="#272d38"/>
+<text x="48" y="226" font-size="30" font-weight="700" fill="#f0f3f8" letter-spacing="-1">200+</text><text x="48" y="250" font-size="13" fill="#9aa4b5">Moonsill downloads</text><line x1="224" y1="196" x2="224" y2="256" stroke="#272d38"/><text x="244" y="226" font-size="30" font-weight="700" fill="#f0f3f8" letter-spacing="-1">18,900+</text><text x="244" y="250" font-size="13" fill="#9aa4b5">fundr. games plays</text><line x1="420" y1="196" x2="420" y2="256" stroke="#272d38"/><text x="440" y="226" font-size="30" font-weight="700" fill="#f0f3f8" letter-spacing="-1">23</text><text x="440" y="250" font-size="13" fill="#9aa4b5">risks found, 12 High</text><line x1="616" y1="196" x2="616" y2="256" stroke="#272d38"/><text x="636" y="226" font-size="30" font-weight="700" fill="#f0f3f8" letter-spacing="-1">Top 4%</text><text x="636" y="250" font-size="13" fill="#9aa4b5">TryHackMe</text>
+</svg>
